@@ -13,6 +13,7 @@ Defines roles in the organisation and permissions.
 |---|---|---|
 |id|int|Auto-generated|
 |member_status_id|int|From [member_status](#member_status) above|
+|is_active|boolean|This member is active|
 |is_admin|boolean|This member is an administrator and can approve new members|
 |is_ypo|boolean|This member is a Youth Protection Officer|
 |is_ac|boolean|This member is on the Árd Comhairle|
@@ -28,4 +29,4 @@ Secretary is also used in both the AC and branch level (assuming that AC secreta
 * Secretary (AC) - `is_ac`
 * Secretary (Branch) - `is_admin`
 
-Simple membership, "Active Member", would have a row in `member_status` and `member_permission`, its permissions would be set to all False.
+Simple membership, "Active Member", would have a row in `member_status` and `member_permission`, its permissions would be set to all False except `is_active`.
