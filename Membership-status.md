@@ -11,6 +11,7 @@ Defines roles in the organisation and permissions.
 ### member_permission
 |Field|Type|Definition|
 |---|---|---|
+|id|int|Auto-generated|
 |member_status_id|int|From [member_status](#member_status) above|
 |is_admin|boolean|This member is an administrator and can approve new members|
 |is_ypo|boolean|This member is a Youth Protection Officer|
