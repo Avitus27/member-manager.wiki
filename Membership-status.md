@@ -30,3 +30,6 @@ Secretary is also used in both the AC and branch level (assuming that AC secreta
 * Secretary (Branch) - `is_admin`
 
 Simple membership, "Active Member", would have a row in `member_status` and `member_permission`, its permissions would be set to all False except `is_active`.
+
+Related:
+* [Member](Member)
