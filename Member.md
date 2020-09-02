@@ -1,4 +1,3 @@
-# Member
 The representation of a member
 
 ## Definition
